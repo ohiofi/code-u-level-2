@@ -45,6 +45,11 @@ Consider the ghosts in the game Pac-Man. They follow rule-based algorithms. http
 
 Machine-learning algorithms are inspired by how living creatures learn. You give the machine data, a goal and feedback when it’s on the right track – and leave it to work out the best way of achieving the end.[^2]
 
+YouTube machine learning examples:
+- [Teaching an AI to walk](https://www.youtube.com/watch?v=cg2o_JIRtvk)
+- [AI Learns to Run Faster than Usain Bolt | World Record](https://www.youtube.com/watch?v=u647osOlrHQ)
+- [AI Learns to Race Hurdles (deep reinforcement learning)](https://www.youtube.com/watch?v=MrbizZybHi4)
+
 ### Four categories of algorithms
 
 Fry[^2] states that there are four main categories of algorithms:
