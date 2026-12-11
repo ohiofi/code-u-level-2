@@ -1,4 +1,4 @@
-#code-u-level-2
+# code-u-level-2
 
 Table of Contents:
  - [What is A.I.?](#what-is-ai)
